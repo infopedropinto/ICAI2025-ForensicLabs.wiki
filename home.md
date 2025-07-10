@@ -4,15 +4,15 @@ ICAI 2025 - Digital Forensics and IR
 
 ## Volatility
 
-**Install Volatility v2** - https://bit.ly/44LiACv
+* **Install Volatility v2** - https://bit.ly/44LiACv
 
-**Volatility 3** - https://github.com/volatilityfoundation/volatility3
+* **Volatility 3** - https://github.com/volatilityfoundation/volatility3
 
-**Documentation** - https://github.com/volatilityfoundation/volatility?tab=readme-ov-file
+* **Documentation** - https://github.com/volatilityfoundation/volatility?tab=readme-ov-file
 
-**Volatility Workbench** - https://bit.ly/3Tx3sna
+* **Volatility Workbench** - https://bit.ly/3Tx3sna
 
-**Get RAM Image** - https://bit.ly/4lK0E1P
+* **Get RAM Image** - https://bit.ly/4lK0E1P
 
 ### Create RAM image
 
