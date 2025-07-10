@@ -31,3 +31,5 @@ volatility -f cridex.vmem --profile=WinXPSP2x86 printkey -K "Software\Microsoft\
 strings 1640.dmp | grep -Fi "KB00207877.exe"
 ```
 <h3>Wireshark</h3>
+
+**Download** - https://www.wireshark.org/
