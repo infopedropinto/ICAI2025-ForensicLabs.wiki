@@ -4,14 +4,12 @@ ICAI 2025 - Digital Forensics and IR
 
 ## Volatility
 
-### Install
-
-**Install Volatility v2 **- https://bit.ly/44LiACv
+**Install Volatility v2** - https://bit.ly/44LiACv
 
 **Get RAM Image** - https://bit.ly/4lK0E1P
 
 
-Create RAM image
+### Create RAM image
 
 ```vol.py -f cridex.vmem imageinfo
 vol.py -f cridex.vmem --profile=WinXPSP2x86 pslist
