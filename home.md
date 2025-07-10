@@ -16,10 +16,12 @@ ICAI 2025 - Digital Forensics and IR
 
 ### Create RAM image
 
-```vol.py -f cridex.vmem imageinfo
+```
+
+vol.py -f cridex.vmem imageinfo
 vol.py -f cridex.vmem --profile=WinXPSP2x86 pslist
 vol.py -f cridex.vmem --profile=WinXPSP2x86 pstree
-vol.py -f cridex.vmem --profile=WinXPSP2x86 pstree
+vol.py -f cridex.vmem --profile=WinXPSP2x86 psxview
 
 vol.py -f cridex.vmem --profile=WinXPSP2x86 connscan
 vol.py -f cridex.vmem --profile=WinXPSP2x86 sockets
@@ -31,8 +33,8 @@ strings 1640.dmp | grep -Fi "41.168.5.140" -C 5
 strings 1640.dmp | less
 
 strings 1640.dmp | grep -Fi "/zb/v_01_a/in/"
-volatility -f cridex.vmem --profile=WinXPSP2x86 hivelist
-volatility -f cridex.vmem --profile=WinXPSP2x86 printkey -K "Software\Microsoft\Windows\CurrentVersion\Run"
+vol.py -f cridex.vmem --profile=WinXPSP2x86 hivelist
+vol.py -f cridex.vmem --profile=WinXPSP2x86 printkey -K "Software\Microsoft\Windows\CurrentVersion\Run"
 strings 1640.dmp | grep -Fi "KB00207877.exe"
 ```
 <h3>Wireshark</h3>
